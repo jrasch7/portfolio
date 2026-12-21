@@ -85,3 +85,32 @@
 | Dívida e pendências | `docs/DEBT.md` |
 | Git, branch, PR | `docs/desenvolvimento/FLUXO_GIT.md` |
 | Histórico de entregas | `docs/arquivo/LOG.md` |
+
+## Sinais de design feito por IA: não usar (regra do dono, 2026-12-21)
+
+Vale para toda tela, site, app, material de marketing e peça visual deste projeto. Estes 20 padrões entregam
+"feito por IA" e ficam **proibidos por padrão**; só entram com motivo de marca escrito no PR. Fonte: reel
+"20 sinais de design feito por IA" (Pedro Pinto, Instagram, 2026-12-19).
+
+1. Seta (→) em todos os botões e links.
+2. Pontinhos entre palavras ("iOS · Android · Web").
+3. Etiqueta pequena em caixa alta acima do título (eyebrow: "— FUNCIONALIDADES").
+4. Fundo creme, bege ou "papel".
+5. Uma palavra do título em itálico serifado ("Lança mais *rápido*").
+6. Ícone de brilho (✦ sparkle) para dizer "tem IA".
+7. Tudo dentro de card, card dentro de card.
+8. Roxo por todo lado (botão, gradiente, destaque).
+9. Seções numeradas "01 · 02 · 03".
+10. Ponto verde piscando ("todos os sistemas ativos").
+11. Brilho desfocado atrás do título (luz sem fonte no hero).
+12. Fonte Instrument Serif (a serifada "da IA").
+13. Caixa de destaque com borda colorida só à esquerda.
+14. Três cards lado a lado com ícone + título + texto.
+15. Pílula acima do título ("Novo · Versão 2.0 disponível →").
+16. A palavra "real" repetida ("Resultados reais para problemas reais").
+17. Estatística inventada ("10x", "99,9%", "50k+") sem medição de verdade.
+18. Frases de duas palavras ("Sem esforço. Sem limites. Só resultados.").
+19. Seção que sobe com fade ao rolar, em toda seção.
+20. Dithering (textura pontilhada/granulada de efeito).
+
+Antes de entregar tela, confira a captura contra esta lista. Número na tela só com fonte real.
