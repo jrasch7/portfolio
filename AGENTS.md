@@ -86,6 +86,23 @@
 | Git, branch, PR | `docs/desenvolvimento/FLUXO_GIT.md` |
 | Histórico de entregas | `docs/arquivo/LOG.md` |
 
+## Fácil de usar como app nativo (regra do dono, 2026-12-22)
+
+Vale para toda tela de todos os projetos do dono. A pessoa abre e sabe o que fazer, sem manual. Base: psicologia de
+software (leis de Hick, Fitts e Jakob; revelação progressiva; reconhecer em vez de lembrar; carga cognitiva).
+
+1. **Uma ação principal por tela.** Um botão cheio só; o resto é secundário. Menos opções à vista, decisão mais rápida (Hick).
+2. **O próximo passo sempre à vista.** A tela inicial mostra o que fazer agora ("Cadastre o primeiro serviço"), com o botão que faz. Cadastro longo vira lista de passos com o que já foi feito marcado.
+3. **Lista primeiro, detalhe depois.** Coisa que se repete (clientes, produtos, perfis) é uma lista com "Novo" no topo; tocar abre a tela do item. Nunca empilhar todos os formulários numa página que obriga a rolar até o fim.
+4. **Contexto já preenchido.** Dentro de um item, tudo é dele: não pedir de novo o que a tela já sabe (cliente, item, data de hoje). Padrões sensatos e sugestão do próximo valor.
+5. **Revelação progressiva.** O essencial à vista; o avançado em "Mais opções", fechado. Formulário novo pede o mínimo para existir (um campo, se der) e o resto vem depois.
+6. **Navegação de app.** Celular: barra de abas embaixo, no alcance do polegar, com no máximo 5 destinos; o resto vai em "Mais". "Voltar" no canto de cima. Alvo de toque com 44 px ou mais (Fitts). Os mesmos padrões dos apps que a pessoa já usa (Jakob).
+7. **Feedback na hora e no lugar.** Toda ação responde (salvo, enviando 2 de 5, erro com o motivo real e o que fazer). Envio começa ao escolher o arquivo, sem botão extra.
+8. **Estado vazio ensina.** Lista vazia diz o que é e tem o botão para criar o primeiro.
+9. **Texto curto e do jeito que a pessoa fala.** Rótulo diz o que acontece ("Publicar", "Copiar link"), sem jargão técnico.
+
+Antes de entregar tela: abrir no celular (390 px) e no computador, fazer o fluxo inteiro tocando, e conferir esta lista.
+
 ## Sinais de design feito por IA: não usar (regra do dono, 2026-12-21)
 
 Vale para toda tela, site, app, material de marketing e peça visual deste projeto. Estes 20 padrões entregam
